@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>16 Months ❤️ Upasana & Shuprabhat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Poppins',sans-serif;
+background: radial-gradient(circle,#000,#0a0a0a);
+color:white;
+overflow-x:hidden;
+}
+
+/* LOCK + INTRO + END */
+#lock,#intro,#ending{
+position:fixed;
+width:100%;
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:black;
+z-index:999;
+}
+#intro,#ending{display:none;}
+
+#main{display:none;text-align:center;}
+
+h1{
+font-family:'Pacifico';
+color:#ff4d6d;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* HEART */
+.mainHeart{
+font-size:70px;
+cursor:pointer;
+animation:pulse 1.5s infinite;
+}
+@keyframes pulse{50%{transform:scale(1.3);}}
+
+/* STORY */
+.story{
+max-width:900px;
+margin:auto;
+padding:30px;
+line-height:1.9;
+}
+
+/* SLIDESHOW */
+.slideshow{
+width:300px;
+height:400px;
+margin:auto;
+position:relative;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 0 25px #ff4d6d;
+display:flex;
+justify-content:center;
+align-items:center;
+background:black;
+}
+
+.slide{
+position:absolute;
+max-width:100%;
+max-height:100%;
+object-fit:contain;   /* FIX */
+object-position:center; /* center crop */
+opacity:0;
+transition:1.5s ease;
+}
+.slide.active{
+opacity:1;
+}
+
+/* MINI HEART */
+.mini{
+position:fixed;
+top:100vh;
+z-index:9999;
+pointer-events:none;
+animation:floatUp 4s linear forwards,colorChange 2s infinite alternate;
+text-shadow:0 0 5px #ff4d6d,0 0 10px #ff4d6d,0 0 20px #ff4d6d;
+}
+@keyframes floatUp{
+to{transform:translateY(-120vh) scale(1.5);opacity:0;}
+}
+@keyframes colorChange{
+0%{color:#ff4d6d;}
+50%{color:#ff99cc;}
+100%{color:#ff1a75;}
+}
+
+/* NAME HEART */
+.nameHeart{
+position:fixed;
+top:100vh;
+font-size:14px;
+color:#ff4d6d;
+z-index:9999;
+animation:floatUp 5s linear forwards;
+}
+
+/* CURSOR TRAIL */
+.trail{
+position:fixed;
+font-size:12px;
+pointer-events:none;
+animation:fade 1s linear forwards;
+}
+@keyframes fade{
+to{opacity:0;transform:translateY(-20px);}
+}
+
+/* SECRET */
+#secret{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#111;
+padding:30px;
+border-radius:20px;
+z-index:10000;
+text-align:center;
+}
+
+/* BUTTON */
+button{
+padding:10px 20px;
+background:#ff4d6d;
+border:none;
+border-radius:20px;
+color:white;
+cursor:pointer;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+<div id="lock">
+<h2>Enter Password 💖</h2>
+<input type="password" id="pass">
+<button onclick="check()">Unlock</button>
+</div>
+
+<!-- INTRO -->
+<div id="intro">
+<h1>💖 16 Months 💖</h1>
+<p>Upasana ❤️ Shuprabhat</p>
+<button onclick="enter()">Enter</button>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<div class="hero">
+
+<!-- SLIDESHOW -->
+<div class="slideshow">
+<img src="photo1.jpg" class="slide active">
+<img src="photo2.jpg" class="slide">
+<img src="photo3.jpg" class="slide">
+<img src="photo4.jpg" class="slide">
+</div>
+
+<div class="mainHeart" onclick="showSecret()">❤️</div>
+<h2 id="type"></h2>
+<button onclick="playMusic()">Play Music 🎶</button>
+
+</div>
+
+<div class="story">
+<p>Tum meri life mein ek simple Instagram follow se aayi thi 💫📱, Durga Puja mein mujhe dekh kar… aur sach bolu toh main tumhe pehle se hi pasand karta tha par bolne se darta tha 😅❤️ phir jab tumhara follow aaya toh main bohot khush hua 😍🎉, humari “Hi–Hello” se baat shuru hui aur dheere dheere roz hone lagi 💬✨ pata chala tum mere ghar ke peeche rehti ho 🏡😳, tab laga ye sab coincidence nahi hai 💞🌍 phir ek din maine himmat karke (thoda nashe mein 😅🍻) tumhe “I love you” bol diya ❤️💌, tumne turant haan nahi bola par New Year ki raat 12 baje tumne mera proposal accept kiya 🎆🎊 aur meri life ka sabse beautiful moment ban gaya 💖🥹 uske baad college ke eye contact 👀💘, sharmana 😊🙈, letters 💌📜, chocolates 🍫😍, chhup chhup ke milna 🤫❤️ sab kuch ek cute love story ban gaya 💕✨ pehli baar tumne dare mein mujhe “I love you” bola 😳❤️ aur maine signal mein “love you too” kaha 🤟💖, wo feeling alag hi thi 🥺💫 phir dheere dheere humara relationship strong hota gaya 💪❤️, maine tumhe ring pehnayi 💍🥰 aur pehli baar tumhara haath pakda 🤝💞 lekin meri galtiyon ki wajah se kabhi kabhi tum hurt hui 😔💔, main tumhe utni importance nahi de paya jitni tum deserve karti thi 😞🙏 aur humare jhagde bhi hue 😣⚡ par tumne hamesha mujhe maaf kiya 🤍🥹 aur chances diye 🔁❤️, isliye aaj bas itna kehna hai ki main tumse bohot pyaar karta hoon 😘❤️, tum meri aadat ho 💫, meri khushi ho 😄💕 aur main har din better banne ki koshish karunga sirf tumhare liye 🥺🌹❤️✨</p>
+</div>
+
+<audio id="music"><source src="song.mp3"></audio>
+
+</div>
+
+<!-- SECRET -->
+<div id="secret">
+<h2>💖 Surprise 💖</h2>
+<p id="secretText"></p>
+<button onclick="closeSecret()">Close</button>
+</div>
+
+<!-- END -->
+<div id="ending">
+<h1>💖 16 Months Complete 💖</h1>
+<p>Forever yours ❤️</p>
+</div>
+
+<script>
+
+/* PASSWORD */
+function check(){
+if(pass.value==="010526"){
+lock.style.display="none";
+intro.style.display="flex";
+}}
+
+/* ENTER + SLIDESHOW */
+let slides=document.querySelectorAll(".slide");
+let index=0;
+let slideInterval;
+
+function changeSlide(){
+slides[index].classList.remove("active");
+index=(index+1)%slides.length;
+slides[index].classList.add("active");
+}
+
+function enter(){
+intro.style.display="none";
+main.style.display="block";
+music.play();
+
+/* sync slideshow with music */
+slideInterval=setInterval(changeSlide,3000);
+}
+
+/* TYPE */
+let txt="Upasana ❤️ Shuprabhat";
+let i=0;
+function type(){
+if(i<txt.length){
+typeEl.innerHTML+=txt[i++];
+setTimeout(type,80);
+}}
+let typeEl=document.getElementById("type");
+type();
+
+/* MINI HEARTS */
+setInterval(()=>{
+let h=document.createElement("div");
+h.innerHTML="❤️";
+h.className="mini";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(Math.random()*10+8)+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),4000);
+},100);
+
+/* NAME HEART */
+setInterval(()=>{
+let h=document.createElement("div");
+h.innerHTML="Upasana ❤️";
+h.className="nameHeart";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),5000);
+},700);
+
+/* CURSOR TRAIL */
+document.addEventListener("mousemove",e=>{
+let t=document.createElement("div");
+t.innerHTML="❤️";
+t.className="trail";
+t.style.left=e.clientX+"px";
+t.style.top=e.clientY+"px";
+document.body.appendChild(t);
+setTimeout(()=>t.remove(),1000);
+});
+
+/* 100 MESSAGES */
+let messages=[
+"I love you ❤️","You are my world 💖","Forever mine ❤️","My happiness ❤️",
+"My peace 💖","My everything ❤️","Always yours 💖","My soulmate 💖",
+"My life ❤️","My smile 💖","My strength ❤️","My forever 💖",
+"You complete me ❤️","My heartbeat ❤️","My angel 💖",
+"My queen ❤️","My reason 💖","My dream girl 💖","My forever person ❤️",
+"My home 💖","I miss you ❤️","I care for you 💖","I’m yours ❤️",
+"You are my forever 💖",
+"I choose you always ❤️","My destiny 💖","My calm ❤️","My chaos 💖",
+"My heartbeat forever ❤️","My daily happiness 💖","My night thought ❤️",
+"My morning smile 💖","My love forever ❤️","My best part 💖",
+"My sweetest feeling ❤️","My favorite person 💖","My safe place ❤️",
+"My emotional home 💖","My heart keeper ❤️","My forever girl 💖",
+"My everything always ❤️","My endless love 💖","My dream come true ❤️",
+"My soul connection 💖","My forever happiness ❤️","My heart beat 💖",
+"My never ending love ❤️","My forever universe 💖","I will always choose you 💖"
+];
+
+/* SECRET */
+function showSecret(){
+let r=messages[Math.floor(Math.random()*messages.length)];
+secretText.innerText=r;
+secret.style.display="block";
+}
+function closeSecret(){secret.style.display="none";}
+
+/* MUSIC */
+function playMusic(){music.play();}
+
+/* ENDING */
+window.onscroll=()=>{
+if(window.innerHeight+window.scrollY>=document.body.offsetHeight){
+ending.style.display="flex";
+}
+}
+
+</script>
+
+</body>
+</html>
